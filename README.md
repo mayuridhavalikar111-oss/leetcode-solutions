@@ -14,6 +14,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/mayuridhavalikar111-oss/leetcode-solutions/tree/master/0002-add-two-numbers) |
+| [0622-design-circular-queue](https://github.com/mayuridhavalikar111-oss/leetcode-solutions/tree/master/0622-design-circular-queue) |
 ## Recursion
 |  |
 | ------- |
@@ -22,6 +23,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/mayuridhavalikar111-oss/leetcode-solutions/tree/master/0001-two-sum) |
+| [0622-design-circular-queue](https://github.com/mayuridhavalikar111-oss/leetcode-solutions/tree/master/0622-design-circular-queue) |
 ## Hash Table
 |  |
 | ------- |
@@ -55,4 +57,12 @@
 |  |
 | ------- |
 | [2427-number-of-common-factors](https://github.com/mayuridhavalikar111-oss/leetcode-solutions/tree/master/2427-number-of-common-factors) |
+## Design
+|  |
+| ------- |
+| [0622-design-circular-queue](https://github.com/mayuridhavalikar111-oss/leetcode-solutions/tree/master/0622-design-circular-queue) |
+## Queue
+|  |
+| ------- |
+| [0622-design-circular-queue](https://github.com/mayuridhavalikar111-oss/leetcode-solutions/tree/master/0622-design-circular-queue) |
 <!---LeetCode Topics End-->
