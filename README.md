@@ -23,6 +23,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/mayuridhavalikar111-oss/leetcode-solutions/tree/master/0001-two-sum) |
+| [0136-single-number](https://github.com/mayuridhavalikar111-oss/leetcode-solutions/tree/master/0136-single-number) |
 | [0622-design-circular-queue](https://github.com/mayuridhavalikar111-oss/leetcode-solutions/tree/master/0622-design-circular-queue) |
 ## Hash Table
 |  |
@@ -65,4 +66,8 @@
 |  |
 | ------- |
 | [0622-design-circular-queue](https://github.com/mayuridhavalikar111-oss/leetcode-solutions/tree/master/0622-design-circular-queue) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/mayuridhavalikar111-oss/leetcode-solutions/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
